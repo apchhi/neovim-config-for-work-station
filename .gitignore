@@ -1,0 +1,9 @@
+printf '%s\n' \
+  '*.swp' \
+  '*.swo' \
+  '*~' \
+  '.DS_Store' \
+  '.env' \
+  '.venv/' \
+  '__pycache__/' \
+  > .gitignore

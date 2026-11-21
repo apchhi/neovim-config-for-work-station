@@ -10,9 +10,26 @@ vim.opt.signcolumn = "yes"
 vim.opt.mouse = "a"
 vim.opt.clipboard = "unnamedplus"
 
-vim.opt.wrap = false
-vim.opt.scrolloff = 8
 vim.opt.sidescrolloff = 8
+
+-- ==========================================
+-- Scrolling and line wrapping
+-- ==========================================
+
+-- Keep 7 screen lines around the cursor
+vim.opt.scrolloff = 7
+
+-- Visually wrap long lines
+vim.opt.wrap = true
+
+-- Wrap at word boundaries where possible
+vim.opt.linebreak = true
+
+-- Indent wrapped screen lines
+vim.opt.breakindent = true
+
+-- Don't split words unnecessarily
+vim.opt.showbreak = "↪ "
 
 -- ==========================================
 -- Indentation

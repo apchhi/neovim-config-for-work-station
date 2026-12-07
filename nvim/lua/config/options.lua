@@ -91,3 +91,21 @@ vim.opt.listchars = {
 
 vim.cmd("syntax enable")
 vim.cmd("filetype plugin indent on")
+
+-- ==========================================
+-- Python indentation
+-- ==========================================
+
+vim.g.python_indent = {
+  -- One indentation level after opening (
+  open_paren = "shiftwidth()",
+
+  -- One level for nested parentheses
+  nested_paren = "shiftwidth()",
+
+  -- One level for continued expressions
+  continue = "shiftwidth()",
+
+  -- Align closing ) with beginning of expression
+  closed_paren_align_last_line = false,
+}

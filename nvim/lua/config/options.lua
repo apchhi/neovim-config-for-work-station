@@ -71,6 +71,21 @@ vim.opt.timeoutlen = 400
 vim.opt.updatetime = 250
 
 -- ==========================================
+-- Whitespace visualization
+-- ==========================================
+
+-- Always show whitespace characters
+vim.opt.list = true
+
+-- Display spaces as dots and tabs as arrows
+vim.opt.listchars = {
+  space = "·",
+  tab = ">-",
+  trail = "•",
+  nbsp = "␣",
+}
+
+-- ==========================================
 -- Syntax highlighting
 -- ==========================================
 
